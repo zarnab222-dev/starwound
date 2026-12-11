@@ -24,11 +24,14 @@ export function App() {
     preference.addEventListener("change", update);
     return () => preference.removeEventListener("change", update);
   }, []);
+  const portfolioHost = window.location.hostname.endsWith(".zarnab.dev")
+    ? "zarnab.dev"
+    : "sanji3.dev";
   return (
     <main aria-label="Starwound: a wounded living field">
       <RuptureBackdrop installation={installation} paused={reducedMotion} />
-      <a className="cluster-return" href="https://shin86.dev/">
-        ← shin86.dev
+      <a className="cluster-return" href={`https://${portfolioHost}/`}>
+        ← {portfolioHost}
       </a>
       <AmbientSound />
     </main>
