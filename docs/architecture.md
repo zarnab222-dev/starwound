@@ -26,7 +26,7 @@ This is an authored generative organism around a physical sketch, not simulated 
 
 The field uses 16/24/30 redraws per second at low/medium/high detail, with pixel-ratio caps 1/1.5/2. The adaptive budget records the actual complete field draw. Model ticks and event timing do not depend on quality. Wound curls are bounded at 24/42/58 and evaluated detached marks at 40/70/110; char marks remain 150/260/380 plus 13 fixed fissures. Filament and corona budgets remain bounded.
 
-The public entry point no longer imports the separate WebGL trajectory renderer, local-media UI, cue study, or containment planes. Those experimental modules remain unmounted. The current published renderer is intentionally Canvas 2D, so cloud browser inspection covers that actual renderer rather than a WebGL fallback. Physical-device performance still requires separate measurement.
+The public entry point no longer imports the separate WebGL trajectory renderer, local-media UI, cue study, or containment planes. Their last source snapshot is at 704e554. The current published renderer is intentionally Canvas 2D, so cloud browser inspection covers that actual renderer rather than a WebGL fallback. Physical-device performance still requires separate measurement.
 
 ## Release
 

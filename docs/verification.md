@@ -228,3 +228,7 @@ Codex should generate and commit `package-lock.json`, switch CI to `npm ci`, rep
 - `npm run check` passes TypeScript, Oxlint and all 30 existing tests. `npm run build -- --configLoader runner` passes; the default loader was blocked from writing into the reused read-only dependency cache. existing installed dependencies were reused, with no package changes.
 - browser checked 1280 × 720 and 390 × 844: one artwork canvas, visible bottom-left return link, separate bottom-right sound control, no horizontal overflow. tab focuses the return link; enter navigates to `https://shin86.dev/`. sound activation changed its accessible label to mute and muting restored play. this check confirms UI state, not physical speaker audibility.
 - navigation-only change leaves rendering, simulation and audio code unchanged. main merge and mirrored production release remain unapproved.
+
+## 2026-12-13 - retire inactive experiments
+
+Removed the unused trajectory and containment renderers, the local soundtrack and its API test. The public entry and dependencies are unchanged. On Node 24.20.0, npm run check passed before (30 tests) and after (29). Independent offline installs and builds of 704e554 and the cleanup produced byte-identical HTML, JS and CSS, verified with SHA-256. No browser, device, listening or deployment check in this comparison.

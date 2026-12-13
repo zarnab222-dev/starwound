@@ -8,7 +8,7 @@ The quiet sound icon starts an original ominous ambient bed, generated locally w
 
 ## Development
 
-React, TypeScript, Vite, Canvas 2D and npm. The existing Three.js and local-media experiments remain in source history/modules but are not imported into the public experience. No backend, credentials, uploaded media, or paid service is needed.
+React, TypeScript, Vite, Canvas 2D and npm. The earlier Three.js and local-media experiments are available in Git at 704e554. No backend, credentials, uploaded media, or paid service is needed.
 
 ```sh
 npm ci
